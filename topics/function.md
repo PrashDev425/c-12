@@ -1,6 +1,6 @@
 # Function
 
-1. [Function](##function)
+1. [Function Introduction](#function-introduction)
 2. [Function Declaration (Function Prototype)](#function-declaration-function-prototype)
 3. [Function Definition](#function-definition)
 4. [Invoking (Calling) a Function](#invoking-calling-a-function)
@@ -9,7 +9,7 @@
    - [Based on Source (Origin)](#based-on-source-origin)
    - [Based on Arguments and Return Value](#based-on-arguments-and-return-value)
 
-## Function
+## Function Introduction
 
 In **C**, a function is a **block of code** that performs a **specific task**.
 
