@@ -8,6 +8,7 @@
 6. [Types of Functions](#types-of-functions)
    - [Based on Source (Origin)](#based-on-source-origin)
    - [Based on Arguments and Return Value](#based-on-arguments-and-return-value)
+7. [Classwork](#classwork)
 
 ## Function Introduction
 
@@ -130,3 +131,23 @@ int add(int a, int b) // Module function
 | 3. No arguments, Return value    | No            | Yes              | `int getNumber(void);`    | Does not take input but returns a value to the caller.                          |
 | 4. Arguments, Return value       | Yes           | Yes              | `int add(int a, int b);`  | Takes input and returns a computed result. This is the most commonly used type. |
 
+
+## Classwork
+
+- Write a function ``printTable()`` that takes no arguments and prints the multiplication table of 5 from 1 to 10.
+
+- Write a function ``printEvenNumbers(int start, int end)`` that accepts two integers and prints all even numbers between them.
+
+- Write a function ``getNumber()`` that asks the user to enter an integer and returns that integer to ``main()``.
+
+- Write a function ``findMax(int a, int b, int c)`` that accepts three integers and returns the largest value.
+
+- Write a function ``sign()`` that takes an integer as an argument and returns:
+    - ``1`` if the number is positive
+    - ``-1`` if the number is negative
+    - ``0`` if the number is zero
+
+- Write a C function ``isEven()`` that takes an integer as an argument and returns:
+
+    - ``1`` if the number is even
+    - ``0`` if the number is odd
